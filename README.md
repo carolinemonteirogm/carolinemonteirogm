@@ -5,18 +5,7 @@
 Estudante do **1º semestre de Ciência da Computação** na **URI Campus Santiago (RS)**, iniciando minha jornada na área de tecnologia com foco na construção de uma base sólida em algoritmos, lógica de programação e **Desenvolvimento Web Interativo**. Atualmente estou me aprofundando nos fundamentos de **JavaScript** e em tudo o que envolve a criação de interfaces dinâmicas, responsivas e centradas na experiência do usuário.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO/)
-[![Gmail](https://img.shields.io/badge/Gmail-carolinemonteirogm%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carolinemonteirogm@gmail.com)
-
----
-
-## 🚀 Projetos & Práticas em Destaque
-
-- **[JavaScript: Fundamentos para Desenvolvimento Web Interativo](#):** Repositório de estudos e exercícios práticos abordando variáveis, tipos de dados, estruturas condicionais, laços de repetição, funções, arrays, objetos e manipulação dinâmica de páginas.
-- **[Projetos de Manipulação do DOM & Eventos](#):** Pequenas aplicações front-end focadas em interação com o usuário (event listeners, validação de formulários, alteração dinâmica de estilos e atualização de conteúdo em tempo real).
-- **[Interfaces Web com HTML5 & CSS3](#):** Construção de layouts semânticos e responsivos utilizando Flexbox, CSS Grid e boas práticas de estilização para diferentes tamanhos de tela.
-- **[Lógica de Programação & Algoritmos](#):** Resolução de desafios e exercícios acadêmicos do 1º semestre voltados ao raciocínio lógico e estruturação de código limpo.
-
-*(Dica: substitua os `#` acima pelos links reais dos repositórios dela no GitHub à medida que for subindo os códigos.)*
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carolinemonteirogm@gmail.com)
 
 ---
 
