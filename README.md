@@ -17,15 +17,14 @@ Estudante do **1º semestre de Ciência da Computação** na **URI Campus Santia
 ![ES6+](https://img.shields.io/badge/ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![DOM](https://img.shields.io/badge/DOM_Manipulation-005571?style=for-the-badge)
 ![Responsive Design](https://img.shields.io/badge/Responsive_Design-38B2AC?style=for-the-badge)
 
 **Fundamentos de Computação & Boas Práticas**
 
-![Logica](https://img.shields.io/badge/Logica_de_Programacao-4A154B?style=for-the-badge)
+![Logic Programming](https://img.shields.io/badge/Logic_Programming-4B0082?style=flat)
 ![Algoritmos](https://img.shields.io/badge/Algoritmos-1565C0?style=for-the-badge&logo=thealgorithms&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-![Fetch API](https://img.shields.io/badge/Fetch_API-2E7D32?style=for-the-badge)
+[![Fetch API](https://img.shields.io/badge/Fetch_API-000000?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
 
 **Ferramentas & Ambiente de Desenvolvimento**
 
