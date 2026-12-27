@@ -5,7 +5,7 @@
 Estudante do **1º semestre de Ciência da Computação** na **URI Campus Santiago (RS)**, iniciando minha jornada na área de tecnologia com foco na construção de uma base sólida em algoritmos, lógica de programação e **Desenvolvimento Web Interativo**. Atualmente estou me aprofundando nos fundamentos de **JavaScript** e em tudo o que envolve a criação de interfaces dinâmicas, responsivas e centradas na experiência do usuário.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO/)
-[![Email](https://img.shields.io/badge/Email-seu__email%40exemplo.com-D14836?style=for-the-badge&logo=mail.ru&logoColor=white)](mailto:seu_email@exemplo.com)
+[![Email](https://img.shields.io/badge/Email-seu__email%40exemplo.com-D14836?style=for-the-badge&logo=mail.ru&logoColor=white)](mailto:carolinemonteirogm@gmail.com)
 
 ---
 
