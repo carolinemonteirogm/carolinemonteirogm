@@ -21,7 +21,6 @@ Estudante do **1º semestre de Ciência da Computação** na **URI Campus Santia
 
 **Fundamentos de Computação & Boas Práticas**
 
-![Logic Programming](https://img.shields.io/badge/Logic_Programming-4B0082?style=flat)
 ![Algoritmos](https://img.shields.io/badge/Algoritmos-1565C0?style=for-the-badge&logo=thealgorithms&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 [![Fetch API](https://img.shields.io/badge/Fetch_API-000000?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
