@@ -17,16 +17,16 @@ Estudante do **1º semestre de Ciência da Computação** na **URI Campus Santia
   <img src="https://img.shields.io/badge/ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="ECMAScript 6+" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/DOM_Manipulation-005571?style=for-the-badge" alt="DOM Manipulation" />
-  <img src="https://img.shields.io/badge/Responsive_Design-38B2AC?style=for-the-badge" alt="Responsive Design" />
+  <img src="https://img.shields.io/badge/DOM%20Manipulation-005571?style=for-the-badge" alt="DOM Manipulation" />
+  <img src="https://img.shields.io/badge/Responsive%20Design-38B2AC?style=for-the-badge" alt="Responsive Design" />
 </p>
 
 **Fundamentos de Computação & Boas Práticas**
 <p>
-  <img src="https://img.shields.io/badge/L%C3%B3gica_de_Programa%C3%A7%C3%A3o-4A154B?style=for-the-badge" alt="Lógica de Programação" />
+  <img src="https://img.shields.io/badge/Logica%20de%20Programacao-4A154B?style=for-the-badge" alt="Lógica de Programação" />
   <img src="https://img.shields.io/badge/Algoritmos-1565C0?style=for-the-badge&logo=thealgorithms&logoColor=white" alt="Algoritmos" />
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-  <img src="https://img.shields.io/badge/Fetch_API-2E7D32?style=for-the-badge" alt="Fetch API" />
+  <img src="https://img.shields.io/badge/Fetch%20API-2E7D32?style=for-the-badge" alt="Fetch API" />
 </p>
 
 **Ferramentas & Ambiente de Desenvolvimento**
